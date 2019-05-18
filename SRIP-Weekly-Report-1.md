@@ -6,7 +6,7 @@
 
 **Week of Internship** : 1
 
-**Activities** : Installed the pre-requisites satisfying ubuntu virtual machine, ran the experiment on it to get rough idea what all things to be done. Found three.js library of JavaScript for 3D graphics and learnt its basics from its documentation. Tried and succeeded in implementing some of the required functionalities of the experiment using HTML, CSS, and JS with help of the three.js library. Tried improving the GUI to some extent.
+**Activities** : Installed the pre-requisites satisfying ubuntu virtual machine, ran the experiment on it to get rough idea of all the things to be done. Found three.js library of JavaScript for 3D graphics and learnt its basics from its documentation. Tried and succeeded in implementing some of the required functionalities of the experiment using HTML, CSS, and JS with help of the three.js library. Tried improving the GUI to some extent.
 
 **Issues/ Challenges** : Learning new library in JS. Finding the proper functionalities in the library and implementing them properly to get desired result.
 
