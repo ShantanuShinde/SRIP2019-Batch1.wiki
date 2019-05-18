@@ -1,17 +1,17 @@
 # Weekly Report 1 of Summer Remote Internship Programme 2019
 
-**Student Name**: Shantanu Shinde
+**Student Name** : Shantanu Shinde
 
-**Mentor Name **: Paryul Jain , Balamma Boya
+**Mentor Name ** : Paryul Jain , Balamma Boya
 
-Week of Internship : 1
+**Week of Internship** : 1
 
-Activities: Installed the pre-requisites satisfying ubuntu virtual machine, ran the experiment on it to get rough idea what all things to be done. Found three.js library of JavaScript for 3D graphics and learnt its basics from its documentation. Tried and succeeded in implementing some of the required functionalities of the experiment using HTML, CSS, and JS with help of the three.js library. Tried improving the GUI to some extent.
+**Activities** : Installed the pre-requisites satisfying ubuntu virtual machine, ran the experiment on it to get rough idea what all things to be done. Found three.js library of JavaScript for 3D graphics and learnt its basics from its documentation. Tried and succeeded in implementing some of the required functionalities of the experiment using HTML, CSS, and JS with help of the three.js library. Tried improving the GUI to some extent.
 
-Issues/ Challenges : Learning new library in JS. Finding the proper functionalities in the library and implementing them properly to get desired result.
+**Issues/ Challenges** : Learning new library in JS. Finding the proper functionalities in the library and implementing them properly to get desired result.
 
-Targets Achieved : Completed adding most of the requirements functionalities into the experiment.
+**Targets Achieved** : Completed adding most of the requirements functionalities into the experiment.
 
-Technical Learnings : HTML, CSS, JS, three.js. Improved my web development skills.
+**Technical Learnings** : HTML, CSS, JS, three.js. Improved my web development skills.
 
-Behavioural Learnings : Improved my communicating skills by interacting with the mentors and fellow interns. 
+**Behavioural Learnings** : Improved my communicating skills by interacting with the mentors and fellow interns. 
