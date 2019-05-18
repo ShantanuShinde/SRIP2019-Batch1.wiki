@@ -2,7 +2,7 @@
 
 **Student Name** : Shantanu Shinde
 
-**Mentor Name ** : Paryul Jain , Balamma Boya
+**Mentor Name** : Paryul Jain , Balamma Boya
 
 **Week of Internship** : 1
 
