@@ -1,7 +1,7 @@
 # Weekly Report 2 of Summer Remote Internship Programme 2019
 **Student Name :** Shantanu Shinde
 
-**Mentor Name **: Miss Balamma Boya, Mr.Paryul Jain
+**Mentor Name**: Miss Balamma Boya, Mr.Paryul Jain
 
 **Week of Internship** : 2
 
