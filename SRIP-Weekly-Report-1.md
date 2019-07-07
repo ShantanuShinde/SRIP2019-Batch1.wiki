@@ -1,4 +1,4 @@
-# Weekly Report 1 of Summer Remote Internship Programme 2019
+# Weekly Report 1 of Summer Remote Internship Program 2019
 
 **Student Name** : Shantanu Shinde
 
